@@ -1,0 +1,12 @@
+site_name: 2027 소상공인·프리랜서 세금·노무 가이드
+site_url: https://kr-tax-labor-guide.readthedocs.io/
+site_description: 카드수수료, 종합소득세, 시급·월급 환산을 2027년 기준 공개 자료로 정리한 무료 가이드입니다. GM SOLUTION(지엠솔루션)이 만들고 관리합니다.
+site_author: GM SOLUTION(지엠솔루션)
+theme:
+  name: readthedocs
+  language: ko
+nav:
+  - 홈: index.md
+  - 카드수수료: card-fee.md
+  - 종합소득세: income-tax.md
+  - 시급·월급 환산: hourly-monthly.md
